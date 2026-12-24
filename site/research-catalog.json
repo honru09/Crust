@@ -425,14 +425,14 @@
       "issue_url": "https://github.com/Solizardking/Crust/issues/339",
       "references": [
         "https://github.com/Solizardking/Crust/pull/399#issuecomment-8047137056",
-        "https://github.com/Solizardking/Crust/issues/339#issuecomment-8044628040",
         "https://github.com/Solizardking/Crust/pull/376",
+        "https://github.com/Solizardking/Crust/issues/339#issuecomment-8044628040",
         "https://github.com/Solizardking/Crust/pull/399"
       ],
       "reward_sol": 0.25,
       "slot_id": "PQ-01",
-      "stage": "activated_pr_pending",
-      "status": "active",
+      "stage": "accepted_awaiting_address",
+      "status": "accepted",
       "title": "PqAI: SHRINCS signer-state model"
     },
     {
@@ -955,5 +955,5 @@
       "title": "Round 2: close one core PR #2 limit (optimizer speedup, u128, or duplicate accounts)"
     }
   ],
-  "snapshot": "2026-12-24T22:25:12Z"
+  "snapshot": "2026-12-24T22:32:52Z"
 }
